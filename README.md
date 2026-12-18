@@ -1,5 +1,4 @@
 # 📧 Email Spam Detection Using NLP and Machine Learning
-# 📧 Email Spam Detection Using NLP and Machine Learning
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-00897B?style=flat)
