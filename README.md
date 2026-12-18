@@ -190,6 +190,10 @@ Through this project, I gained practical knowledge of:
 
 https://github.com/pravina6/email_spam_detection
 
+## 🚀 Live Demo
+
+[Launch Email Spam Detection App](https://emailspamdetection-asr4ecmqf7vkk6ytjddlyw.streamlit.app/)
+
 ---
 
 **Natural Language Processing | Machine Learning | Python | Streamlit**
