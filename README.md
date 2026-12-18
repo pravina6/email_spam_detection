@@ -1,4 +1,7 @@
 # 📧 Email Spam Detection Using NLP and Machine Learning
+## 🚀 Live Demo
+
+[Launch Email Spam Detection App](https://emailspamdetection-asr4ecmqf7vkk6ytjddlyw.streamlit.app/)
 
 ## 📌 Project Overview
 
@@ -190,9 +193,6 @@ Through this project, I gained practical knowledge of:
 
 https://github.com/pravina6/email_spam_detection
 
-## 🚀 Live Demo
-
-[Launch Email Spam Detection App](https://emailspamdetection-asr4ecmqf7vkk6ytjddlyw.streamlit.app/)
 
 ---
 
