@@ -1,4 +1,148 @@
 # 📧 Email Spam Detection Using NLP and Machine Learning
+# 📧 Email Spam Detection Using NLP and Machine Learning
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-00897B?style=flat)
+![NLP](https://img.shields.io/badge/NLP-512DA8?style=flat)
+![NLTK](https://img.shields.io/badge/NLTK-154734?style=flat)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![TF-IDF](https://img.shields.io/badge/TF--IDF-0078D4?style=flat)
+![Naive Bayes](https://img.shields.io/badge/Naive%20Bayes-6A1B9A?style=flat)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+
+Machine Learning-powered email classification system designed to identify spam and legitimate emails using Natural Language Processing.
+
+---
+
+## 🚀 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](YOUR_STREAMLIT_APP_URL)
+
+[Launch Email Spam Detection App](YOUR_STREAMLIT_APP_URL)
+
+---
+
+## 📌 Project Overview
+
+Email Spam Detection is a Machine Learning mini project developed using Natural Language Processing (NLP) to classify email messages as **Spam** or **Not Spam (Ham)**.
+
+The application processes email content using NLP techniques, converts text into numerical features using TF-IDF, and predicts the email category using a trained classification model.
+
+An interactive web application is developed using Streamlit to demonstrate the complete NLP workflow.
+
+---
+
+## 🎯 Project Objectives
+
+- Understand Natural Language Processing fundamentals.
+- Perform text cleaning and preprocessing.
+- Convert textual data into numerical features.
+- Classify emails using Machine Learning.
+- Visualize NLP preprocessing results.
+- Deploy a trained model using Streamlit.
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| NLTK | Natural Language Processing |
+| Regular Expressions | Text cleaning |
+| Scikit-learn | Machine Learning |
+| TF-IDF | Feature extraction |
+| Multinomial Naive Bayes | Email classification |
+| Joblib | Model serialization |
+| Streamlit | Web application |
+
+---
+
+## 🧠 NLP Concepts Implemented
+
+- Text Cleaning
+- Tokenization
+- Stop Word Removal
+- Stemming
+- Lemmatization
+- TF-IDF Vectorization
+- Text Classification
+
+---
+
+## ⚙️ Project Workflow
+
+```mermaid
+flowchart TD
+    A[Email Input] --> B[Text Cleaning]
+    B --> C[Tokenization]
+    C --> D[Stop Word Removal]
+    D --> E[Stemming]
+    E --> F[TF-IDF Vectorization]
+    F --> G[Naive Bayes Classification]
+    G --> H{Prediction}
+    H --> I[Spam]
+    H --> J[Not Spam]
+    I --> K[Model Confidence Score]
+    J --> K
+
+    style A fill:#1565C0,color:#fff
+    style F fill:#6A1B9A,color:#fff
+    style G fill:#EF6C00,color:#fff
+    style I fill:#C62828,color:#fff
+    style J fill:#2E7D32,color:#fff
+    style K fill:#00838F,color:#fff
+```
+
+> Lemmatization is demonstrated separately for educational purposes. Stemming is used in the classification workflow.
+
+---
+
+## 📂 Project Structure
+
+```text
+email_spam_detection/
+│
+├── app.py
+├── email_spam_model.pkl
+├── requirements.txt
+└── README.md
+```
+
+| File | Description |
+|---|---|
+| app.py | Complete Streamlit application and NLP preprocessing |
+| email_spam_model.pkl | Trained model, TF-IDF vectorizer and stop words |
+| requirements.txt | Required Python dependencies |
+| README.md | Project documentation |
+
+---
+
+## 🚀 Features
+
+- Interactive email input.
+- Step-by-step NLP preprocessing.
+- Tokenization and stop word visualization.
+- Stemming and lemmatization results.
+- TF-IDF feature visualization.
+- Spam and non-spam classification.
+- Model confidence score.
+- Pre-trained model integration.
+- Streamlit-based user interface.
+
+---
+
+## 💻 Installation and Setup
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/pravina6/email_spam_detection.git
+```
+
+### Step 2: Navigate to the Project Folder
+
+```bash
 ## 🚀 Live Demo
 
 [Launch Email Spam Detection App](https://emailspamdetection-asr4ecmqf7vkk6ytjddlyw.streamlit.app/)
