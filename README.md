@@ -1,0 +1,195 @@
+# 📧 Email Spam Detection Using NLP and Machine Learning
+
+## 📌 Project Overview
+
+Email Spam Detection is a Machine Learning mini project developed using Natural Language Processing (NLP) to classify email messages as **Spam** or **Not Spam (Ham)**.
+
+The application processes email content using NLP techniques, converts text into numerical features using TF-IDF, and predicts the email category using a trained classification model.
+
+An interactive web application is developed using Streamlit to demonstrate the complete NLP workflow.
+
+## 🎯 Project Objectives
+
+- Understand Natural Language Processing fundamentals.
+- Perform text cleaning and preprocessing.
+- Convert textual data into numerical features.
+- Classify emails using Machine Learning.
+- Visualize NLP preprocessing results.
+- Deploy a trained model using Streamlit.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| NLTK | Natural Language Processing |
+| Regular Expressions | Text cleaning |
+| Scikit-learn | Machine Learning |
+| TF-IDF | Feature extraction |
+| Multinomial Naive Bayes | Email classification |
+| Joblib | Model serialization |
+| Streamlit | Web application |
+
+## 🧠 NLP Concepts Implemented
+
+1. Text Cleaning
+2. Tokenization
+3. Stop Word Removal
+4. Stemming
+5. Lemmatization
+6. TF-IDF Vectorization
+7. Text Classification
+
+## ⚙️ Project Workflow
+
+```text
+Email Input
+    ↓
+Text Cleaning
+    ↓
+Tokenization
+    ↓
+Stop Word Removal
+    ↓
+Stemming
+    ↓
+TF-IDF Vectorization
+    ↓
+Naive Bayes Classification
+    ↓
+Spam / Not Spam
+    ↓
+Model Confidence Score
+```
+
+Lemmatization is demonstrated separately for educational purposes. Stemming is used in the classification workflow.
+
+## 📂 Project Structure
+
+```text
+email_spam_detection/
+│
+├── app.py
+├── email_spam_model.pkl
+├── requirements.txt
+└── README.md
+```
+
+| File | Description |
+|---|---|
+| app.py | Complete Streamlit application and NLP preprocessing |
+| email_spam_model.pkl | Trained model, TF-IDF vectorizer and stop words |
+| requirements.txt | Required Python dependencies |
+| README.md | Project documentation |
+
+## 🚀 Features
+
+- Interactive email input.
+- Step-by-step NLP preprocessing.
+- Tokenization and stop word visualization.
+- Stemming and lemmatization results.
+- TF-IDF feature visualization.
+- Spam and non-spam classification.
+- Model confidence score.
+- Pre-trained model integration.
+- Streamlit-based user interface.
+
+## 💻 Installation and Setup
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/pravina6/email_spam_detection.git
+```
+
+### Step 2: Navigate to the Project Folder
+
+```bash
+cd email_spam_detection
+```
+
+### Step 3: Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 4: Run the Application
+
+```bash
+streamlit run app.py
+```
+
+### Step 5: Open in Browser
+
+```text
+http://localhost:8501
+```
+
+## 🧪 Sample Input and Expected Output
+
+### Spam Email
+
+**Input:**
+
+Congratulations! You have won a free cash prize. Claim your reward now.
+
+**Expected Output:** Spam
+
+### Non-Spam Email
+
+**Input:**
+
+Please attend tomorrow's meeting and submit your project report.
+
+**Expected Output:** Not Spam
+
+## 📊 Dataset and Model
+
+The model is trained using a small synthetic dataset containing 20 labelled spam and non-spam emails.
+
+The trained classifier, TF-IDF vectorizer and stop words are stored in `email_spam_model.pkl`.
+
+The saved model allows the application to make predictions without retraining every time.
+
+This project is intended for educational purposes. Its real-world classification accuracy has not been established.
+
+## ☁️ Streamlit Deployment
+
+1. Upload the project files to GitHub.
+2. Visit https://share.streamlit.io/
+3. Connect your GitHub account.
+4. Select the email_spam_detection repository.
+5. Select the main branch.
+6. Set the main file path to app.py.
+7. Click Deploy.
+
+## 📈 Future Enhancements
+
+- Train the model using a larger real-world email dataset.
+- Compare multiple Machine Learning algorithms.
+- Add phishing email detection.
+- Support email file uploads.
+- Implement multilingual spam detection.
+- Evaluate performance using precision, recall, F1-score and confusion matrix.
+
+## 📚 Learning Outcomes
+
+Through this project, I gained practical knowledge of:
+
+- Natural Language Processing
+- Text preprocessing
+- Feature extraction
+- Machine Learning classification
+- Model serialization and deserialization
+- Streamlit application development
+- GitHub version control
+- Model deployment
+
+## 🔗 GitHub Repository
+
+https://github.com/pravina6/email_spam_detection
+
+---
+
+**Natural Language Processing | Machine Learning | Python | Streamlit**
