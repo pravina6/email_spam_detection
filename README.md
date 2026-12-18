@@ -184,7 +184,7 @@ Through this project, I gained practical knowledge of:
 - Model serialization and deserialization
 - Streamlit application development
 - GitHub version control
-- Model deployment
+- Model deployment.
 
 ## 🔗 GitHub Repository
 
